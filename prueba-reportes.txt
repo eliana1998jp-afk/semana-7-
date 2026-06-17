@@ -1,0 +1,7 @@
+Al consultar la ruta GET /reportes, el sistema muestra todos los reportes que han sido registrados previamente mediante la ruta POST.
+
+Cada reporte aparece almacenado dentro de un arreglo con un identificador, el tipo de reporte y su descripción.
+
+De esta manera es posible visualizar la información registrada en memoria mientras el servidor se encuentra en funcionamiento. Si el servidor se reinicia,
+
+los reportes desaparecen porque no están almacenados en una base de datos.
